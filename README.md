@@ -1,0 +1,1 @@
+# Online-KMS-Activation-Script-v6.0
