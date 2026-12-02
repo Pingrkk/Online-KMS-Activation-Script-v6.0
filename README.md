@@ -1,3 +1,1 @@
-<a href="https://github.com/Pingrkk/Online-KMS-Activation-Script-v6.0">
-  <img src="https://img.shields.io/badge/README-OPEN-blue?style=for-the-badge&logo=github" alt="README">
-</a>
+[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-RAR-success?style=for-the-badge&logo=github)](https://github.com/Pingrkk/Online-KMS-Activation-Script-v6.0/releases/download/v6.0/Online.KMS.Activation.Script.v6.0.rar)
